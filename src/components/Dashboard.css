@@ -1,0 +1,126 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Poppins,sans-serif;
+}
+
+.dashboard-page{
+height:100vh;
+background:linear-gradient(135deg,#1d2b64,#f8cdda);
+display:flex;
+justify-content:center;
+align-items:center;
+overflow:hidden;
+position:relative;
+}
+
+/* Main container */
+
+.dashboard-container{
+width:900px;
+padding:40px;
+border-radius:20px;
+background:rgba(255,255,255,0.15);
+backdrop-filter:blur(20px);
+border:1px solid rgba(255,255,255,0.3);
+box-shadow:0 20px 40px rgba(0,0,0,0.3);
+transition:0.4s;
+}
+
+.dashboard-container:hover{
+transform:translateY(-8px);
+box-shadow:0 30px 60px rgba(0,0,0,0.35);
+}
+
+/* Title */
+
+.dashboard-title{
+text-align:center;
+color:white;
+font-size:34px;
+margin-bottom:30px;
+letter-spacing:1px;
+}
+
+/* Grid */
+
+.card-grid{
+display:grid;
+grid-template-columns:repeat(2,1fr);
+gap:25px;
+}
+
+/* Glass cards */
+
+.glass-card{
+padding:25px;
+border-radius:15px;
+background:rgba(255,255,255,0.2);
+backdrop-filter:blur(10px);
+color:white;
+transition:0.4s;
+cursor:pointer;
+border:1px solid rgba(255,255,255,0.3);
+}
+
+.glass-card h3{
+margin-bottom:10px;
+}
+
+.glass-card:hover{
+transform:scale(1.05) translateY(-5px);
+box-shadow:0 0 20px rgba(255,255,255,0.6);
+background:rgba(255,255,255,0.3);
+}
+
+/* Floating circles */
+
+.floating-circle{
+position:absolute;
+border-radius:50%;
+background:rgba(255,255,255,0.2);
+backdrop-filter:blur(10px);
+animation:float 8s infinite ease-in-out;
+}
+
+.d1{
+width:200px;
+height:200px;
+top:10%;
+left:10%;
+}
+
+.d2{
+width:150px;
+height:150px;
+bottom:10%;
+right:10%;
+animation-delay:2s;
+}
+
+.d3{
+width:120px;
+height:120px;
+top:60%;
+left:40%;
+animation-delay:4s;
+}
+
+/* Floating animation */
+
+@keyframes float{
+
+0%{
+transform:translateY(0px);
+}
+
+50%{
+transform:translateY(-40px);
+}
+
+100%{
+transform:translateY(0px);
+}
+
+}
